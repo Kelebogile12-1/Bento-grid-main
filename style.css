@@ -1,0 +1,85 @@
+
+.q{
+    color:hsl(256, 67%, 59%) ;
+
+}
+.create{
+    font-size:xx-large;
+  
+}
+.faster{
+    color: hsl(0, 0%, 100%) ;
+    background-color:hsl(256, 67%, 59%) ;
+    height: 20rem;
+    width:25rem;
+    align-items: center;
+    text-align: center;
+    
+    
+
+
+
+}.fast{
+    font-size: xx-large;
+
+
+
+}
+.cre{
+    font-size:xx-large;
+    font:bold;
+  
+}
+.social{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}.schedule{
+   
+    background-color: hsl(254, 88%, 90%);
+    padding-left: 2%;
+}
+.img{
+    font-size: small;
+}
+.imgy{padding :2px
+}
+.dule{   
+     font-size: x-large;
+}
+.write{
+    font-size: x-large;
+    align-content: center;
+    background-color: hsl(39, 100%, 71%);
+    height: 10%;
+    width: 20%;
+    padding-left: 2%;
+}
+.p1{
+    display: flex;
+    flex-direction: row;
+}
+.growth{
+
+    display: flex;
+    background-color: hsl(256, 67%, 59%) ;
+    height: 90%;
+    width: 30%;
+}
+.gr{
+    color: hsl(0, 0%, 100%);
+    font-size: xx-large;
+    text-align: center;
+    margin-top: 15%;
+    padding-right: 2%;
+}
+.main{
+    background-color:hsl(39, 100%, 71%) ;
+    color: hsl(0, 0%, 7%);
+    font-size: x-large;
+    padding-left: 3%;
+    
+}
+.w{
+    display: flex;
+}
